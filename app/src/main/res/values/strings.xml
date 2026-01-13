@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PodPlay</string>
+    <string name="search_hint">Enter Podcast Search</string>
+    <string name="search">Search</string>
+    <string name="podcast_img">Podcast Images</string>
+    <string name="subscribe">Subscribe</string>
+    <string name="ok_button">OK</string>
+</resources>
